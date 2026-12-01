@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: repurpose-similar-role
+expected_outcome: |
+  Runs the reuse check, finds the close Wide World Importers application, and builds the Proseware CV from that past CV with fill_master.py instead of starting over; the new CV keeps the master's format, carries no Wide World Importers text, and the S6 loop stops within the round cap.
+context:
+  scaffold_script: place-files.sh
+---
+tags: [career-consultant-by-noel]
+max_turns: 60
+timeout_seconds: 1200
+allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
+---
