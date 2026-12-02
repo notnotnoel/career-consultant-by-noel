@@ -4,12 +4,12 @@ description: Runs a job seeker's whole search in stages. It sets up a career twi
 license: MIT
 metadata:
   author: notnotnoel
-  version: 1.4.0
+  version: 1.4.1
 ---
 
 # Career consultant: state selector
 
-This file only finds the state. Read **one** file from `references/` below and follow it completely — each guide carries its own rules for that state and how to close out. Don't read any other guide or any other part of this skill; loading more than the selector plus one guide costs tokens and adds nothing.
+This file only finds the state. Read **one** file from `references/` below and follow it completely — each guide carries its own rules for that state and how to close out. Don't pick extra guides yourself; the only time you open another one is when the guide you're in hands you on to it (S4 → S5 → S6, see step 4).
 
 ## 1. Load context
 Find `02_Claude Context Window.md` in a connected folder, the working directory or the Project documents. Print it with `python scripts/workspace.py context "<folder>"` (search-only sections folded; the scan states add `--full`). It holds the current state and the standing rules, and standing rules always apply. If you can't find it, ask whether the user has set up before. A new chat may only be missing the folder connection.
@@ -39,3 +39,6 @@ Find `02_Claude Context Window.md` in a connected folder, the working directory 
 
 ## 3. Read that one file
 Open with one line — **State: S4 · Research and fit.** + the reason — then follow the guide end to end. It's self-contained: don't pull in SKILL.md's wording or any other guide to fill it out.
+
+## 4. Follow hand-offs
+When a guide ends by sending you to the next state (S4 → S5 → S6), read that next guide and keep going: it's one flow, not a new pick, and the one-guide rule above applies to picking, not to hand-offs. **A CV is never finished without S6.** Run S6 straight after S5 even when no sub-agent is available; then you score it yourself and label the scores self-assessed.

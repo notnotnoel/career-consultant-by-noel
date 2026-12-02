@@ -60,10 +60,13 @@ Look in `99_All Files/00_Career Sources/` for an approved master `.docx` (named 
 
 - **ATS:** every must-have keyword appears where it's true. List any you couldn't place truthfully.
 - **Voice:** no generic filler such as "results-driven" or "dynamic".
+- **Line standard:** every bullet meets "Every bullet" above (outcome first, two lines at most, units, strong verbs).
 - **Truth gates:** every number traces to a twin line and agrees with the Corrections log; tools and certifications only if the twin confirms them, with official names. For REUSE, check every carried-over line too: the twin may have changed since, and an older CV can hold wording the twin doesn't support. Replace such wording with the twin's.
 - **Font:** if a substitution was reported, tell the user to export the final PDF from Word or Pages and check the page count there.
 
-Bump the version (v2, v3, …) on every rebuild after the user has seen one. Then go straight to **S6**.
+Bump the version (v2, v3, …) on every rebuild after the user has seen one.
+
+**Then run S6 now:** read `references/s6-hm-scoring-loop.md` and follow it in this same turn. S6 is not optional and doesn't need a sub-agent. Don't set the tracker to `CV ready` and don't call the CV final until S6 has scored it.
 
 ## Standing rules
 Use only facts in `00_Career Twin.md` — ask rather than invent a number. A career fact that surfaces here goes into the twin in one line, then stay in this state. Never send, submit, accept or decline anything for the user — draft only. Research people and companies from public professional sources only. Never write ID numbers, bank details or passwords into any file. Load only what this state needs: reuse files already in the role folder (hand-off, research brief, twin slice, edit file) instead of re-reading or re-fetching. Before you finish: replace the context file's Current state block (at most 10 lines: state, what happened, next action, any new rule); put application details in the role's `handoff.md`, and move superseded lines to History.

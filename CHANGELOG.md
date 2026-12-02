@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.1 · 2026-12-03
+
+- **Fix: S6 was skipped.** The selector's "read one guide" rule stopped S5 from handing on to S6, and the sub-agent wording made S6 look optional. Hand-offs (S4 → S5 → S6) are now explicit; S6 always runs after S5, scored by one independent sub-agent when available and self-assessed otherwise. A CV isn't final or `CV ready` until S6 has scored it.
+- **S6 depth restored:** four default readers again (hiring manager, sponsor, peer, recruiter), two objections each, up to 3 rounds (5 on request), plus a "Scored by" column.
+- **S4 hand-off is always written**, even when S5 follows in the same chat.
+- **S5 line-standard check** is back in the pre-S6 pass.
+- **New eval grader:** S6 actually runs after the CV build.
+
 ## 1.4.0 · 2026-12-01
 
 - **Reuse similar applications.** New `workspace.py similar` ranks past applications against a new JD (TF-IDF plus title match) and gives REUSE, PARTIAL or NEW. S4 records it in the hand-off; S5 then starts from the past CV and changes only what the new JD needs, with a forbidden-terms check so no old company text carries over.

@@ -71,7 +71,7 @@ Token rule for this state: decide first, research second. Never keep raw web pag
 
 8. **Set the priority criterion.** One explicit order, for example *pricing analytics > stakeholder influence > SQL depth*, with a one-line reason. It decides what gets full bullets in S5 and what gets compressed.
 
-9. **Write the hand-off** to `00_JD/handoff.md`, at most 150 words:
+9. **Write the hand-off** to `00_JD/handoff.md`, at most 150 words. Always write it, even when you go straight on to S5 in this chat: S5, S6, S8 and every later reuse check read it.
 
    ```
    Role family: <for example pricing leadership, B2B>
@@ -83,7 +83,7 @@ Token rule for this state: decide first, research second. Never keep raw web pag
    Open questions: <for the user>
    ```
 
-10. **Suggest a new chat.** Recommend a new chat in the Project named `<Company> · <Role> · S5`. Say that S5 there reads only the hand-off, the brief and the twin slice, which keeps the cost of each application flat. If the user wants the CV now in this chat, continue to S5.
+10. **Suggest a new chat.** Recommend a new chat in the Project named `<Company> · <Role> · S5`. Say that S5 there reads only the hand-off, the brief and the twin slice, which keeps the cost of each application flat. If the user wants the CV now in this chat, read `references/s5-resume-build.md` and continue; S5 then hands on to S6.
 
 ## Standing rules
 Use only facts in `00_Career Twin.md` — ask rather than invent a number. A career fact that surfaces here goes into the twin in one line, then stay in this state. Never send, submit, accept or decline anything for the user — draft only. Research people and companies from public professional sources only. Never write ID numbers, bank details or passwords into any file. Load only what this state needs: reuse files already in the role folder (hand-off, research brief, twin slice, edit file) instead of re-reading or re-fetching. Before you finish: replace the context file's Current state block (at most 10 lines: state, what happened, next action, any new rule); put application details in the role's `handoff.md`, and move superseded lines to History.
